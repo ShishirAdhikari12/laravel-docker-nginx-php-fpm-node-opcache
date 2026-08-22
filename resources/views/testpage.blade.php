@@ -17,8 +17,8 @@
             </style>
         @endif
     </head>
-    <body>
-        <h1 class="text-blue-500 text-5xl">title</h1>
-        hello how 
+    <body class="p-4">
+        <h1 class="text-red-500 text-5xl font-bold">Title</h1>
+        hello
     </body>
 </html>

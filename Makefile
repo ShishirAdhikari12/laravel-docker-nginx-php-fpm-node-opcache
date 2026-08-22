@@ -68,3 +68,6 @@ tests: ## Run all tests
 
 tests-html: ## Run tests and generate coverage. Report found in reports/index.html
 	docker exec ${CONTAINER_PHP} php -d zend_extension=xdebug.so -d xdebug.mode=coverage ./vendor/bin/phpunit --coverage-html reports
+
+build-no-cache:
+	@docker compose build api --no-cache
